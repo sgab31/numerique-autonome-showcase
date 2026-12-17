@@ -25,3 +25,34 @@ Les réponses restent dans l'état en mémoire du navigateur. Aucun compte, stoc
 Les documents du projet décrivent six profils de test. Les tests automatisés de navigateur et l'audit d'accessibilité restent à mener. Les choix de scoring, seuils et recommandations nécessitent une validation auprès de publics variés. Aucun résultat de test indépendant n'est revendiqué ici.
 
 Source : décisions de conception du dépôt de développement NumeriqueAutonome et README du prototype V0. Adaptation publique sans code ni données personnelles.
+
+## Architecture et restitution
+
+```mermaid
+flowchart LR
+  Q[Questions et réponses] --> E[Moteur déterministe]
+  E --> A[Autonomie]
+  E --> R[Résilience]
+  E --> C[Alertes critiques]
+  A --> P[Restitution qualitative]
+  R --> P
+  C --> P
+  P --> X[Actions prioritaires et export local]
+```
+
+Le prototype React/TypeScript/Vite sépare les données structurées, les règles de scoring et l'interface. Les règles critiques prévalent sur la moyenne ; la restitution privilégie des niveaux qualitatifs et des actions concrètes.
+
+## Profils de validation documentés
+
+| Profil fictif | Situation explorée |
+|---|---|
+| A | Écosystème Apple bien organisé |
+| B | Écosystème Google sans sauvegarde |
+| C | Utilisateur peu technique |
+| D | NAS et auto-hébergement |
+| E | Indépendant utilisant des SaaS |
+| F | Usage simple et robuste |
+
+Les tests décrits vérifient les alertes attendues, les niveaux qualitatifs et l'ordre des actions, sans pénalisation dogmatique d'un fournisseur ou d'une architecture. Ils ne démontrent pas la validité scientifique du questionnaire. Les parcours navigateur, l'accessibilité et la compréhension des recommandations exigent des essais complémentaires.
+
+Source complémentaire : documentation TESTING.md du prototype V0.
