@@ -21,3 +21,7 @@ Tests automatisés de navigateur et audit d'accessibilité encore à réaliser. 
 
 
 [Portfolio](https://github.com/sgab31) · [Original bilingual documentation](https://github.com/sgab31/sgab31/blob/main/projects/numerique-autonome.md)
+
+## Research and design notes / Recherche et conception
+
+- [Décisions de conception V0](research/decisions-conception-v0.md) (FR)
