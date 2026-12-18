@@ -25,3 +25,7 @@ Tests automatisés de navigateur et audit d'accessibilité encore à réaliser. 
 ## Research and design notes / Recherche et conception
 
 - [Décisions de conception V0](research/decisions-conception-v0.md) (FR)
+
+## Source excerpts / Extraits de code
+
+- [Moteur de règles d’alerte V0](examples/diagnostic-rules/) — extrait réel, documenté, cinq tests ciblés exécutés (FR).
